@@ -1,6 +1,6 @@
-# Welcome to Noba
+Welcome to Noba; The runtime-neutral testing framework.
 
-Building your runtime-neutral tests. Write once, test everywhere.
+Let's build your runtime-neutral tests. Write once, test everywhere.
 
 🚀 [Get Started](/get-started)
 
