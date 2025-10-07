@@ -33,5 +33,4 @@ describe('my first test', ({ test }) => {
 npx noba
 ```
 
-> In another way, you can add `"test": "noba"` to `scripts` in `package.json`
-> then you can do `npm test`
+> In another way, you can add `"test": "noba"` to `scripts` in `package.json` so that you can do `npm test`.
